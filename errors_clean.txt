@@ -1,0 +1,100 @@
+Files with errors: 5
+
+File: C:\Users\Vempa\Downloads\simpletasks final\components\FocusMode.tsx
+  Line 67: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Vempa\Downloads\simpletasks final\components\FocusMode.tsx:67:13
+  65 |             }, 1000);
+  66 |         } else if (timeLeft === 0 && isActive) {
+> 67 |             setIsActive(false);
+     |             ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  68 |             play('success'); // Play sound on finish
+  69 |             triggerConfetti(); // Celebration!
+  70 | (react-hooks/set-state-in-effect)
+
+File: C:\Users\Vempa\Downloads\simpletasks final\components\GroupDetails.tsx
+  Line 61: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Vempa\Downloads\simpletasks final\components\GroupDetails.tsx:61:9
+  59 |         if (!groupId || !user) return;
+  60 |
+> 61 |         setLoading(true); // Start loading when ID changes
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  62 |
+  63 |         // 1. Listen to Group Details (Real-time)
+  64 |         const unsubGroup = onSnapshot(doc(db, 'groups', groupId), (docSnap) => { (react-hooks/set-state-in-effect)
+
+File: C:\Users\Vempa\Downloads\simpletasks final\components\Logo.tsx
+  Line 30: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Vempa\Downloads\simpletasks final\components\Logo.tsx:30:13
+  28 |             return () => clearTimeout(timer);
+  29 |         } else {
+> 30 |             setIsMounted(true);
+     |             ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  31 |         }
+  32 |     }, [animated]);
+  33 | (react-hooks/set-state-in-effect)
+
+File: C:\Users\Vempa\Downloads\simpletasks final\components\TodoDashboard.tsx
+  Line 78: Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Vempa\Downloads\simpletasks final\components\TodoDashboard.tsx:78:7
+  76 |   useEffect(() => {
+  77 |     if (!user) {
+> 78 |       setTasks([]);
+     |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  79 |       return;
+  80 |     }
+  81 | (react-hooks/set-state-in-effect)
+
+File: C:\Users\Vempa\Downloads\simpletasks final\context\ToastContext.tsx
+  Line 38: Error: Cannot access variable before it is declared
+
+`removeToast` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+C:\Users\Vempa\Downloads\simpletasks final\context\ToastContext.tsx:38:13
+  36 |
+  37 |         setTimeout(() => {
+> 38 |             removeToast(id);
+     |             ^^^^^^^^^^^ `removeToast` accessed before it is declared
+  39 |         }, duration);
+  40 |     }, []);
+  41 |
+
+C:\Users\Vempa\Downloads\simpletasks final\context\ToastContext.tsx:42:5
+  40 |     }, []);
+  41 |
+> 42 |     const removeToast = useCallback((id: string) => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 43 |         setToasts((prev) => prev.filter((toast) => toast.id !== id));
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 44 |     }, []);
+     | ^^^^^^^^^^^^ `removeToast` is declared here
+  45 |
+  46 |     return (
+  47 |         <ToastContext.Provider value={{ showToast }}> (react-hooks/immutability)

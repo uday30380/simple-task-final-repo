@@ -1,0 +1,138 @@
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\CertificatesPage.tsx[24m[0m
+[0m    [2m8:40[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m349:76[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m360:70[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m651:93[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\ChallengeTracker.tsx[24m[0m
+[0m   [2m46:64[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                      [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m69:49[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                      [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m99:21[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                      [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m141:8[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'showToast'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Connect.tsx[24m[0m
+[0m  [2m11:24[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m11:38[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m78:23[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\GroupDetails.tsx[24m[0m
+[0m   [2m54:8[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'group'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m  [2m207:21[22m  [33mwarning[39m  'id' is assigned a value but never used                                                                   [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\HealthActivityChart.tsx[24m[0m
+[0m  [2m177:8[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'toggleActivity'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m  [2m503:65[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                           [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\KanbanBoard.tsx[24m[0m
+[0m  [2m156:121[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m198:36[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m199:35[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Login.tsx[24m[0m
+[0m  [2m59:23[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\OnboardingTutorial.tsx[24m[0m
+[0m  [2m25:11[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Profile.tsx[24m[0m
+[0m   [2m14:16[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m15:16[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m91:36[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m99:116[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m101:136[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m102:123[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m103:128[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\QuoteOfTheDay.tsx[24m[0m
+[0m  [2m1:27[22m  [33mwarning[39m  'useEffect' is defined but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\SettingsModal.tsx[24m[0m
+[0m  [2m42:54[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Sidebar.tsx[24m[0m
+[0m  [2m8:24[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\StudentChart.tsx[24m[0m
+[0m   [2m68:54[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m124:83[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\StudentChartRow.tsx[24m[0m
+[0m  [2m7:19[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\TaskItem.tsx[24m[0m
+[0m  [2m180:3[22m  [33mwarning[39m  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\TaskPerformanceGrid.tsx[24m[0m
+[0m  [2m7:11[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\TaskSelectionItem.tsx[24m[0m
+[0m  [2m8:15[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\TaskSelectionModal.tsx[24m[0m
+[0m  [2m8:11[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Testimonials.tsx[24m[0m
+[0m  [2m13:16[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\ThemePicker.tsx[24m[0m
+[0m  [2m1:17[22m  [33mwarning[39m  'useState' is defined but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\TodoDashboard.tsx[24m[0m
+[0m  [2m222:17[22m  [33mwarning[39m  'id' is assigned a value but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\WeeklyProgressChart.tsx[24m[0m
+[0m  [2m14:45[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\Why.tsx[24m[0m
+[0m  [2m104:34[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\AdminUserDetails.tsx[24m[0m
+[0m  [2m11:16[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                          [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m12:16[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                          [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m28:8[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchUserData'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m  [2m55:36[22m  [33mwarning[39m  Unexpected any. Specify a different type                                                                          [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\Analytics.tsx[24m[0m
+[0m  [2m22:52[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\ChallengeManager.tsx[24m[0m
+[0m  [2m12:16[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\EnvironmentConfig.tsx[24m[0m
+[0m  [2m18:8[22m  [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchConfig'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\GalleryManager.tsx[24m[0m
+[0m  [2m11:16[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m55:45[22m  [33mwarning[39m  '_imageUrl' is defined but never used     [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\GamificationManager.tsx[24m[0m
+[0m  [2m18:8[22m  [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchSettings'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\SupportInbox.tsx[24m[0m
+[0m  [2m13:16[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m62:36[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\TestimonialsManager.tsx[24m[0m
+[0m  [2m13:16[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\UserTable.tsx[24m[0m
+[0m   [2m65:36[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m123:78[22m   [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m239:105[22m  [33mwarning[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\components\admin\XPManager.tsx[24m[0m
+[0m  [2m19:8[22m  [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchSettings'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\context\AuthContext.tsx[24m[0m
+[0m  [2m26:14[22m  [33mwarning[39m  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  [2mreact-refresh/only-export-components[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\context\ThemeContext.tsx[24m[0m
+[0m  [2m36:14[22m  [33mwarning[39m  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  [2mreact-refresh/only-export-components[22m[0m
+[0m[0m
+[0m[4mC:\Users\Vempa\Downloads\simpletasks final\context\ToastContext.tsx[24m[0m
+[0m  [2m20:14[22m  [33mwarning[39m  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  [2mreact-refresh/only-export-components[22m[0m
+[0m[0m
+[0m[33m[1m✖ 62 problems (0 errors, 62 warnings)[22m[39m[0m
+[0m[33m[1m[22m[39m[33m[1m  0 errors and 1 warning potentially fixable with the `--fix` option.[22m[39m[0m
+[0m[33m[1m[22m[39m[0m

@@ -1,0 +1,7 @@
+﻿
+> simple-tasks-app@1.0.0 build
+> tsc && vite build
+
+App.tsx(227,18): error TS2367: This comparison appears to be unintentional because the types 'View' and '"testimonials"' have no overlap.
+components/admin/TestimonialsManager.tsx(4,41): error TS6133: 'CheckIcon' is declared but its value is never read.
+components/Profile.tsx(6,102): error TS6133: 'TrashIcon' is declared but its value is never read.
